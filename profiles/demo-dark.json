@@ -1,0 +1,17 @@
+{
+  "name": "Malika Misolova",
+  "title": { "uz": "Dizayner", "ru": "Дизайнер", "en": "Designer" },
+  "bio": {
+    "uz": "Qorong‘i mavzu namunasi. Ma’lumotlar o‘ylab topilgan.",
+    "ru": "Пример тёмной темы. Данные вымышленные.",
+    "en": "Dark theme example. All details are made up."
+  },
+  "phone": "+998 00 000 00 02",
+  "telegram": "+998 00 000 00 02",
+  "whatsapp": "+998 00 000 00 02",
+  "linkedin": "https://www.linkedin.com/",
+  "website": "https://example.org",
+  "theme": "dark",
+  "accent": "#22c55e",
+  "lang": "ru"
+}

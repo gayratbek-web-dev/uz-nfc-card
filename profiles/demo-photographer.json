@@ -1,0 +1,21 @@
+{
+  "name": "Aziz Namunaev",
+  "title": { "uz": "Fotograf", "ru": "Фотограф", "en": "Photographer" },
+  "company": "Demo Studio",
+  "bio": {
+    "uz": "Bu namuna (demo) profil. Ma’lumotlar o‘ylab topilgan.",
+    "ru": "Это демо-профиль. Все данные вымышленные.",
+    "en": "This is a demo profile. All details are made up."
+  },
+  "photo": "/demo/avatar.svg",
+  "phone": "+998 00 000 00 01",
+  "telegram": "telegram",
+  "instagram": "instagram",
+  "email": "aziz@example.com",
+  "website": "example.com",
+  "address": { "uz": "Toshkent, Namuna ko‘chasi, 1", "ru": "Ташкент, ул. Примерная, 1", "en": "1 Example Street, Tashkent" },
+  "theme": "light",
+  "accent": "#2563eb",
+  "lang": "uz",
+  "contactForm": true
+}

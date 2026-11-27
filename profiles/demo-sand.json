@@ -1,0 +1,14 @@
+{
+  "name": "Jane Doe",
+  "title": { "en": "Coffee shop owner", "uz": "Qahvaxona egasi", "ru": "Владелица кофейни" },
+  "company": "Example Coffee",
+  "bio": "Sand theme example. All details are made up.",
+  "phone": "+998 00 000 00 03",
+  "instagram": "instagram",
+  "youtube": "youtube",
+  "address": "Tashkent",
+  "mapUrl": "https://maps.google.com/?q=Tashkent",
+  "theme": "sand",
+  "accent": "#b45309",
+  "lang": "en"
+}

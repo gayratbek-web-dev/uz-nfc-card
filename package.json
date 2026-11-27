@@ -1,0 +1,34 @@
+{
+  "name": "uz-nfc-card",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, open-source Next.js template for NFC / QR digital business-card mini-sites. Uzbek, Russian and English out of the box.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check:profiles": "node scripts/check-profiles.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.59.0",
+    "next": "16.4.6",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
